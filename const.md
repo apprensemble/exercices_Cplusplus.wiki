@@ -13,4 +13,6 @@
 
 ## exemple reunissant toute les formes citées
 
-```C const int* const maMethode(const int* const&) const;```
+```C
+const int* const maMethode(const int* const&) const;
+```
