@@ -1,1 +1,0 @@
-reprise de l'article suivant : http://duramecho.com/ComputerInformation/WhyHowCppConst.html
