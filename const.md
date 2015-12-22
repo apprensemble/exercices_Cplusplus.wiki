@@ -75,6 +75,18 @@ essai_const.cpp:44:18: error: assignment of read-only location '*(renvoieChaine(
 ```
 
 #### valeur en paramètre d'une fonction
+**A présent ça devient plus artistique**
+
+En C il y a trois types de variables :
+
+1. automatiques : c'est à dire celles de la pile. Grosso modo alloué désallouées automatiquement et locales à la fonction.
+2. manuelles : celles du tas. Allouées manuellement via malloc.
+3. statiques : hmmm...Disons qu'elles sont locales à un fichier ou une fonction et residentes même à la sortie de la fonction.
+
+lorsque l'on appelle une fonction avec un parametre, c'est une variable automatique contenant la copie du parametre qui est créée. Cette copie sera détruite à la sortie de la fonction. 
+
+**To be continue / il est tard**
+
 ### utilisation de const en orienté objet
 
 ## exemple réunissant toute les formes citées
