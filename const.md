@@ -100,3 +100,5 @@ int main() {
 
 }
 ```
+
+[inspiré de](http://duramecho.com/ComputerInformation/WhyHowCppConst.html)
